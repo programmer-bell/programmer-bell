@@ -17,6 +17,14 @@
 <h3 align="center">Backend Engineer · System Architecture · DevOps Engineering</h3>
 
 <p align="center">
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=22D3EE&center=true&vCenter=true&width=760&lines=Building+resilient+backend+systems;Designing+scalable+architectures;Automating+cloud+infrastructure;Learning+and+shipping+every+day"
+    alt="Animated engineering roles"
+    width="100%"
+  />
+</p>
+
+<p align="center">
   I build backend services, explore system design, and automate cloud infrastructure.
   <br />
   This GitHub is my engineering lab for practical projects, technical experiments, and continuous learning.
@@ -121,13 +129,38 @@
   <img
     src="./profile-summary-card-output/github_dark/3-stats.svg"
     alt="GitHub statistics"
-    height="170"
+    height="190"
   />
   &nbsp;
   <img
     src="./profile-summary-card-output/github_dark/1-repos-per-language.svg"
     alt="Most used languages across repositories"
-    height="170"
+    height="190"
+  />
+</p>
+
+<p align="center">
+  <img
+    src="./profile-summary-card-output/github_dark/2-most-commit-language.svg"
+    alt="Most used languages in commits"
+    height="190"
+  />
+  &nbsp;
+  <img
+    src="./profile-summary-card-output/github_dark/4-productive-time.svg"
+    alt="Most productive contribution times"
+    height="190"
+  />
+</p>
+
+<p align="center">
+  <img
+    src="https://img.shields.io/badge/PROFILE_DATA-Daily%20Refresh-0891B2?style=for-the-badge&logo=githubactions&logoColor=white"
+    alt="Profile data refreshed daily"
+  />
+  <img
+    src="https://img.shields.io/badge/STATUS-Automated-22C55E?style=for-the-badge&logo=github&logoColor=white"
+    alt="Automation status"
   />
 </p>
 

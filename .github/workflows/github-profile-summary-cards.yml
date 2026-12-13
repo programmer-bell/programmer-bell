@@ -2,21 +2,28 @@ name: GitHub Profile Summary Cards
 
 on:
   schedule:
-    - cron: "17 0 * * *"
+    - cron: "15 6 * * *"
   workflow_dispatch:
 
 permissions:
   contents: write
 
+concurrency:
+  group: profile-generated-assets
+  cancel-in-progress: false
+
 jobs:
   generate:
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     steps:
       - name: Checkout profile repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          fetch-depth: 1
 
       - name: Generate profile summary cards
-        uses: vn7n24fzkq/github-profile-summary-cards@release
+        uses: vn7n24fzkq/github-profile-summary-cards@7022eb6bd48de38b092f54110a8ff8185f2ac4a1
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         with:
@@ -25,4 +32,5 @@ jobs:
           TIME_ZONE: "Asia/Kolkata"
           AUTO_PUSH: true
           THEME: "github_dark"
-          ANIMATION: "fade"
+          ANIMATION: "load"
+          DURATION: "3"
